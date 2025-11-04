@@ -11,7 +11,7 @@ CyberOracle’s architecture combines secure AI request routing, data compliance
 
 [FastAPI Gateway] → [AI Models / External LLM APIs]
 
-│
+↓
 
 ├──> [PostgreSQL Database]
 
