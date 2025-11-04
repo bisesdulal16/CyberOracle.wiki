@@ -4,7 +4,7 @@ CyberOracle’s architecture combines secure AI request routing, data compliance
 
 ---
 
-## 🧠 1. System Overview
+## 1. System Overview
 [Client UI]
 ↓
 [FastAPI Gateway] → [AI Models / External LLM APIs]
@@ -20,7 +20,7 @@ The system logs, monitors, and enforces compliance rules throughout the workflow
 
 ---
 
-## ⚙️ 2. Core Components
+## 2. Core Components
 
 | Component | Description |
 |------------|-------------|
@@ -32,7 +32,7 @@ The system logs, monitors, and enforces compliance rules throughout the workflow
 
 ---
 
-## 🔐 3. Security & Compliance Features
+## 3. Security & Compliance Features
 
 - **Data Loss Prevention (DLP):**  
   The middleware uses Microsoft Presidio to identify and sanitize PII (e.g., names, SSNs, credit card numbers) before transmitting data.
@@ -49,7 +49,7 @@ The system logs, monitors, and enforces compliance rules throughout the workflow
 
 ---
 
-## 🧩 4. Application Flow
+## 4. Application Flow
 
 1. **Client Request:** A user or API client sends a query to CyberOracle.  
 2. **Gateway Layer:** FastAPI middleware intercepts and validates input.  
@@ -60,7 +60,7 @@ The system logs, monitors, and enforces compliance rules throughout the workflow
 
 ---
 
-## 🗃️ 5. Related Files & Directories
+## 5. Related Files & Directories
 
 | Path | Description |
 |------|--------------|
@@ -73,7 +73,7 @@ The system logs, monitors, and enforces compliance rules throughout the workflow
 
 ---
 
-## 🧱 6. Future Enhancements
+## 6. Future Enhancements
 
 - Implement **Zero-Trust access policies** for internal components  
 - Add **OAuth2-based authentication** for API clients  
