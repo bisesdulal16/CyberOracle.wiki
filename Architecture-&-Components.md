@@ -87,6 +87,3 @@ The system logs, monitors, and enforces compliance rules throughout the workflow
 - Expand monitoring with **alerting pipelines** for abnormal activity  
 
 ---
-
-**Next:** [[Operations & Monitoring]]  
-**Back:** [[Home]]
