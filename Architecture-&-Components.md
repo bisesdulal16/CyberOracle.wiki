@@ -6,17 +6,11 @@ CyberOracle’s architecture combines secure AI request routing, data compliance
 
 ## 1. System Overview
 [Client UI]
-
 ↓
-
 [FastAPI Gateway] → [AI Models / External LLM APIs]
-
 │
-
 ├──> [PostgreSQL Database]
-
 ├──> [DLP / Presidio Service]
-
 └──> [Monitoring: Prometheus + Grafana]
 
 **Description:**  
